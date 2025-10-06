@@ -1,8 +1,15 @@
+# Space Graph
+
+## Структура проекту
+
+```
 py_data_last/
-│
-├── main.py
-├── data/
-│   ├── stars.csv
-│   ├── galaxies.csv
-│   └── ai_research.csv
-└── README.md
+├── main.py             # Точка входу: приклад запуску аналізу/візуалізації
+├── README.md           # Цей файл — інструкція і структура проекту
+└── data/
+	├── ai_research.csv # Дані (дослідницький набір) — приклади для аналізу ШІ
+	├── galaxies.csv    # Дані про галактики
+	└── stars.csv       # Дані про зірки
+```
+
+
